@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\ hql-hcql-student-demo\src\main\java\com\demo\main\App.java"/>
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\DoctorAppointmentHibernate\src\main\java\com\doctor\main\App.java"/>
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\jdbcdemo"/>
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\springjdbc-demo\src\main\java\com\example\springjdbc\SpringJdbcDemoApplication.java"/>
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\first\src\main\java\Demo\Hello.java"/>
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\Demo"/>
+			<item value="D:\SEM 4\Full Stack\Spring Boot Programs\Demo"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="All Catalogs"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="com.mineops"/>
+			<item value="com.mining"/>
+			<item value="MineOpLogBook"/>
+			<item value="com.demo"/>
+			<item value="com.doctor"/>
+			<item value="com.klu"/>
+			<item value="com.hibernetdemo"/>
+			<item value="com.cource"/>
+			<item value="com.example"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="MineOpsLogBook"/>
+			<item value="mineops-lite"/>
+			<item value="MineOpLogBook"/>
+			<item value="com.mining"/>
+			<item value=" hql-hcql-student-demo"/>
+			<item value="DoctorAppointmentHibernate"/>
+			<item value="com.doctor"/>
+			<item value="HibernetMysqlCrud"/>
+			<item value="courses"/>
+			<item value="Cource"/>
+			<item value="jdbcdemo"/>
+			<item value="springjdbc-demo"/>
+			<item value="first"/>
+			<item value="mavenproject"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="org.eclipse.m2e.core.ui.internal.dialogs.MavenRepositorySearchDialog">
+		<item key="width" value="480"/>
+		<item key="height" value="536"/>
+		<item key="x" value="507"/>
+		<item key="y" value="110"/>
+	</section>
+</section>

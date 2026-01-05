@@ -1,0 +1,35 @@
+package com.mineops.entity;
+
+import java.sql.Date;
+import javax.persistence.Entity;
+import javax.persistence.Id;
+import javax.persistence.Table;
+
+@Entity
+@Table(name="equipmentusage")
+public class EquipmentUsage {
+
+    @Id
+    private int usageId;
+    private int mineId;
+    private int equipmentId;
+    private Date usageDate;
+    private double runningHours;
+    private String breakdown; // Y/N
+    private double downtimeHours;
+
+    public EquipmentUsage() {}
+
+    public EquipmentUsage(int usageId, int mineId, int equipmentId, Date usageDate,
+                          double runningHours, String breakdown, double downtimeHours) {
+        this.usageId = usageId;
+        this.mineId = mineId;
+        this.equipmentId = equipmentId;
+        this.usageDate = usageDate;
+        this.runningHours = runningHours;
+        this.breakdown = breakdown;
+        this.downtimeHours = downtimeHours;
+    }
+
+    // getters + setters (use IDE to generate)
+}
