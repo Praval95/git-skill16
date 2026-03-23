@@ -2,13 +2,21 @@
 <section name="Workbench">
 	<section name="MavenProjectWizardLocationPage">
 		<list key="location">
+			<item value="D:\SEM 4\Full Stack\SkillWork-main\SkillWork-main\Skill-10\src\App.jsx"/>
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\springcore-student\src\main\java\com\klu\App.java"/>
+			<item value="C:\Users\prava\git\ElectionMonitoringsystem\backend\src\main\java\com\election\config\DataSeeder.java"/>
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\spring-course-list\src\main\resources\applicationContext.xml"/>
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\spring-bank-constructor"/>
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\spring-library-member\src\main\java\com\student\MainApp.java"/>
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\spring-student\pom.xml"/>
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\springfirstapp\src\main\resources\applicationContext.xml"/>
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\procurepulse\src\main\java\com\company\procurepulse\main\TestHibernate.java"/>
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\MineOpsLogBook\src\test\java"/>
 			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\ hql-hcql-student-demo\src\main\java\com\demo\main\App.java"/>
 			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\DoctorAppointmentHibernate\src\main\java\com\doctor\main\App.java"/>
 			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\jdbcdemo"/>
 			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\springjdbc-demo\src\main\java\com\example\springjdbc\SpringJdbcDemoApplication.java"/>
 			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\first\src\main\java\Demo\Hello.java"/>
-			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\Demo"/>
-			<item value="D:\SEM 4\Full Stack\Spring Boot Programs\Demo"/>
 		</list>
 		<list key="projectNameTemplate">
 			<item value="[artifactId]"/>
@@ -51,33 +59,42 @@
 	</section>
 	<section name="MavenProjectWizardArtifactPage">
 		<list key="groupId">
+			<item value=" com.skill12"/>
+			<item value="com.skill12"/>
+			<item value="com.klef.fasd"/>
+			<item value="com.klu"/>
+			<item value="com.inventory"/>
+			<item value="com.klu.springrepo"/>
+			<item value="com.company"/>
 			<item value="com.mineops"/>
 			<item value="com.mining"/>
 			<item value="MineOpLogBook"/>
 			<item value="com.demo"/>
 			<item value="com.doctor"/>
-			<item value="com.klu"/>
 			<item value="com.hibernetdemo"/>
 			<item value="com.cource"/>
 			<item value="com.example"/>
 		</list>
 		<list key="name">
+			<item value="skill12"/>
+			<item value="HibernateInventory"/>
 		</list>
 		<list key="artifactId">
-			<item value="MineOpsLogBook"/>
-			<item value="mineops-lite"/>
-			<item value="MineOpLogBook"/>
-			<item value="com.mining"/>
-			<item value=" hql-hcql-student-demo"/>
-			<item value="DoctorAppointmentHibernate"/>
-			<item value="com.doctor"/>
-			<item value="HibernetMysqlCrud"/>
-			<item value="courses"/>
-			<item value="Cource"/>
-			<item value="jdbcdemo"/>
-			<item value="springjdbc-demo"/>
-			<item value="first"/>
-			<item value="mavenproject"/>
+			<item value="skill12"/>
+			<item value="backend"/>
+			<item value="exam"/>
+			<item value="Spring-Autowiring"/>
+			<item value="springcore-student"/>
+			<item value="HibernateInventory"/>
+			<item value="spring-order-invoice"/>
+			<item value="spring-course-list"/>
+			<item value="spring-bank-constructor"/>
+			<item value="spring-library-member"/>
+			<item value="lms"/>
+			<item value="spring-student"/>
+			<item value="springfirstapp"/>
+			<item value="Spring_Demo"/>
+			<item value="procurepulse"/>
 		</list>
 		<list key="projectNameTemplate">
 			<item value="[artifactId]"/>
@@ -98,7 +115,21 @@
 	<section name="org.eclipse.m2e.core.ui.internal.dialogs.MavenRepositorySearchDialog">
 		<item key="width" value="480"/>
 		<item key="height" value="536"/>
-		<item key="x" value="507"/>
-		<item key="y" value="110"/>
+		<item key="x" value="478"/>
+		<item key="y" value="294"/>
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\prava\git\ElectionMonitoringsystem"/>
+			<item value="D:\SEM 4\Full Stack\SpringBootPrograms\WareOpsLite\WareOpsLite"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
 	</section>
 </section>

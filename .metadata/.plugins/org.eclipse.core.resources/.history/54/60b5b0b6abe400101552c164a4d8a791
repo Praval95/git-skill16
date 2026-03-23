@@ -1,5 +1,0 @@
-package com.doctor.util;
-
-public class HibernateUtil {
-
-}
