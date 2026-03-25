@@ -1,4 +1,4 @@
-package com.skill16.config;
+ackage com.skill16.config;
 
 import java.util.List;
 
